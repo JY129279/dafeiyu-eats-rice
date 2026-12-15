@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+_交付/
+_shots/
+*.tmp
+_play_log.txt
