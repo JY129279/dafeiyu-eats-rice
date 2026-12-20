@@ -1,3 +1,7 @@
 @echo off
-rem ç”¨ pythonw.exe å¯åŠ¨ï¼Œä¸æ˜¾ç¤ºé»‘è‰²å‘½ä»¤è¡Œçª—å£
-start "" pythonw "%~dp0å¤§è‚¥é±¼çˆ±åƒç±³é¥­.pyw"
+set "HERE=%~dp0"
+if exist "%HERE%runtime\pythonw.exe" (
+    start "" "%HERE%runtime\pythonw.exe" "%HERE%´ó·ÊÓã°®³ÔÃ×·¹.pyw"
+) else (
+    start "" pythonw "%HERE%´ó·ÊÓã°®³ÔÃ×·¹.pyw"
+)
